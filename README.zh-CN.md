@@ -10,7 +10,10 @@ https://x.com/antibearthesis/status/2130369758831034744
 
 本仓库是对这篇公开文章方法的独立整理和重写，不是原文的翻译或转载，和原作者没有关联。
 
-配套讲解视频：（即将上线）
+配套讲解视频，系列「钱的游戏」共 3 节课（播放列表：https://www.youtube.com/playlist?list=PLHWTEG2JQOUI）：
+- 第 1 节课 财富是你能说「不」的月数：https://youtu.be/KaIE-oYD8e0
+- 第 2 节课 4% 的公司创造了全部财富：https://youtu.be/ql0FLafGIdI
+- 第 3 节课 一年一天，写出一页「操作手册」（就是本 skill 的流程）：（即将上线）
 
 ## 不构成投资建议
 
