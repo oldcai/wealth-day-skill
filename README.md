@@ -13,7 +13,7 @@ This repo is an independent, reorganised write-up of the method in that public a
 Companion explainer videos, the three-lesson series 「钱的游戏」 (in Chinese; playlist: https://www.youtube.com/playlist?list=PLHWTEG2JQOUI):
 - Lesson 1, wealth is the number of months you can say no: https://youtu.be/KaIE-oYD8e0
 - Lesson 2, 4% of companies created all the wealth: https://youtu.be/ql0FLafGIdI
-- Lesson 3, Wealth Day: one day a year, one page of Operating Manual (the flow of this skill): (coming soon)
+- Lesson 3, Wealth Day: one day a year, one page of Operating Manual (the flow of this skill): https://youtu.be/OTi4K794sEk
 
 ## Not investment advice
 
